@@ -3,11 +3,28 @@
 Here one may find notes for lectures delivered in Saint Petersburg State University 
 on Mathematics Faculty, [Astronomy Department](http://www.astro.spbu.ru/) (?) in 2016-*
 
+They are in Russian, so some knowledge in this area is required :)
+
 ##Currently available:
 
-1. [Математический анализ]
-2. [Линейная алгебра](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/main.pdf)
+1. [Сalculus](#Математический-анализ)
+2. [Linear algebra](#Линейная-алгебра)
 3. No more
+
+## Математический анализ
+* 
+
+## Линейная алгебра
+
+[All in one](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/main.pdf)
+
+### Отдельные главы
+
+* (_в разработке_) [Линейные пространства] потом ссылку допишу
+* (_не написано_)  Матрицы
+* (_не написано_)  Линейные операторы
+* (_не написано_)  Квадратичные формы и скалярные произведения
+
 
 
 
