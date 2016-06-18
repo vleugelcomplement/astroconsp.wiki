@@ -12,7 +12,7 @@ They are in Russian, so some knowledge in this area is required :)
 3. No more
 
 ## Математический анализ
-* 
+ is arriving
 
 ## Линейная алгебра
 
@@ -20,8 +20,8 @@ They are in Russian, so some knowledge in this area is required :)
 
 ### Отдельные главы
 
-* (_в разработке_) [Линейные пространства] потом ссылку допишу
-* (_не написано_)  Матрицы
+* (_в разработке_) [Линейные пространства](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Linspace/linspace.pdf) 
+* (_в разработке_) [Матрицы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Matrices/matrices.pdf) 
 * (_не написано_)  Линейные операторы
 * (_не написано_)  Квадратичные формы и скалярные произведения
 
