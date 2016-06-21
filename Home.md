@@ -22,7 +22,7 @@ They are in Russian, so some knowledge in this area is required :)
 
 * (_в разработке_) [Линейные пространства](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Linspace/linspace.pdf) 
 * (_в разработке_) [Матрицы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Matrices/matrices.pdf) 
-* (_не написано_)  [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
+* (_в разработке_)  [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
 * (_не написано_)  Квадратичные формы и скалярные произведения
 
 
