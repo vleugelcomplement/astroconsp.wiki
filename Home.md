@@ -16,8 +16,10 @@ They are in Russian, so some knowledge in this area is required :)
  [Всё вместе](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/main.tex)
 
 ### Отдельные главы
-* (_в разработке_)[Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
+* (_в разработке_) [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
+
 *
+
 * 
 
 ***
@@ -30,8 +32,8 @@ They are in Russian, so some knowledge in this area is required :)
 
 * (_не обновляется_) [Линейные пространства](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Linspace/linspace.pdf) 
 * (_не обновляется_) [Матрицы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Matrices/matrices.pdf) 
-* (_не обновляется_)  [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
-* (_не написано_)  Квадратичные формы и скалярные произведения
+* (_не обновляется_) [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
+* (_не написано_)    Квадратичные формы и скалярные произведения
 
 
 
