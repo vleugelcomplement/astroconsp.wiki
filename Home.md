@@ -1,6 +1,6 @@
 Welcome to the astroconsp wiki!
 
-Here one may find notes for lectures delivered in Saint Petersburg State University 
+One may find here notes from lectures delivered in Saint Petersburg State University 
 on Mathematics Faculty, [Astronomy Department](http://www.astro.spbu.ru/) (?) in 2016-*
 
 They are in Russian, so some knowledge in this area is required :)
@@ -13,14 +13,11 @@ They are in Russian, so some knowledge in this area is required :)
 
 ## Математический анализ
 ### Осенний семестр 2016 года
- [Всё вместе](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/main.tex)
+ [Всё вместе](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/main.pdf)
 
 ### Отдельные главы
 * (_в разработке_) [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
 
-*
-
-* 
 
 ***
 
