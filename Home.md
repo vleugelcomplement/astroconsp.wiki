@@ -13,7 +13,11 @@ They are in Russian, so some knowledge in this area is required :)
 
 ## Математический анализ
 ### Осенний семестр 2016 года
- [Всё вместе](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/main.pdf)
+
+#### Всё вместе, по стилям
+* [Для ридеров](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_ebook.pdf)
+* [Для печати](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_hardcopy.pdf)
+* [Для чтения с экрана компа](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_timbord.pdf)
 
 ### Отдельные главы
 * (_в разработке_) [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
@@ -31,7 +35,6 @@ They are in Russian, so some knowledge in this area is required :)
 * (_не обновляется_) [Матрицы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Matrices/matrices.pdf) 
 * (_не обновляется_) [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
 * (_не написано_)    Квадратичные формы и скалярные произведения
-
 
 
 
