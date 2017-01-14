@@ -9,7 +9,8 @@ They are in Russian, so some knowledge in this area is required :)
 
 1. [Сalculus](#Математический-анализ)
 2. [Linear algebra](#Линейная-алгебра)
-3. No more
+3. [Statistics](#Матстатистика)
+4. No more
 
 ## Математический анализ
 ### Осенний семестр 2016 года
@@ -19,8 +20,10 @@ They are in Russian, so some knowledge in this area is required :)
 * [Для печати](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_hardcopy.pdf)
 * [Для чтения с экрана компа](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_timbord.pdf)
 
-### Отдельные главы
-* (_в разработке_) [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
+### Отдельные главы, в стиле `timbord`
+* (_есть_) [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
+* (_написано криво_) [Интегралы по путям](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/LineIntegrals/line_integrals.pdf)
+* (_недописано_) [Комлексный анализ](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/TFCV/tfcv.pdf)
 
 
 ***
@@ -36,6 +39,7 @@ They are in Russian, so some knowledge in this area is required :)
 * (_не обновляется_) [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
 * (_не написано_)    Квадратичные формы и скалярные произведения
 
+## Матстатистика (стили будут)
 
-
+[All in one](https://github.com/tis-p30/astroconsp/blob/master/MStatistics2016aut/main.pdf)
 
