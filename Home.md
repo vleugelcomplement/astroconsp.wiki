@@ -1,6 +1,6 @@
 Welcome to the astroconsp wiki!
 
-One may find here notes from lectures delivered in Saint Petersburg State University 
+One may find here notes from lectures delivered in Saint Petersburg State University
 on Mathematics Faculty, [Astronomy Department](http://www.astro.spbu.ru/) (?) in 2016-*
 
 They are in Russian, so some knowledge in this area is required :)
@@ -16,30 +16,51 @@ They are in Russian, so some knowledge in this area is required :)
 ### Осенний семестр 2016 года
 
 #### Всё вместе, по стилям
-* [Для ридеров](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_ebook.pdf)
-* [Для печати](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_hardcopy.pdf)
-* [Для чтения с экрана компа](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/pdf/main_timbord.pdf)
+* [Для ридеров](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_ebook.pdf)
+* [Для печати](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_hardcopy.pdf)
+* [Для чтения с экрана компа](https://taxus-d.github.com/astroconsp/Calculus2016aut/pdf/main_timbord.pdf)
 
-### Отдельные главы, в стиле `timbord`
-* (_есть_) [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
-* (_написано криво_) [Интегралы по путям](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/LineIntegrals/line_integrals.pdf)
-* (_недописано_) [Комлексный анализ](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/TFCV/tfcv.pdf)
+#### Отдельные главы, в стиле `timbord`
+|---|---|
+| (_есть_) | [Дифференциальное исчисление в пространстве](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/DiffInSpace/diff_in_space.pdf)
+| (_написано криво_) |[Интегралы по путям](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/LineIntegrals/line_integrals.pdf)
+| (_недописано_) | [Комлексный анализ](https://github.com/taxus-d/astroconsp/blob/master/Calculus2016aut/tex/TFCV/tfcv.pdf) |
+
+
+### Весенний семестр 2017 года
+
+#### Всё вместе, по стилям
+* [Для ридеров](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_ebook.pdf)
+* [Для печати](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_hardcopy.pdf)
+* [Для чтения с экрана компа](https://taxus-d.github.com/astroconsp/Calculus2016aut/pdf/main_timbord.pdf)
+
+
+#### Отдельные главы, состояние
+|--|--|
+| (_начато_)      | Теория меры
+| (_не написано_) | Дифференциальная геометрия
+| (_не написано_) |Анализ Фурье
+
 
 
 ***
 
 ## Линейная алгебра
 
-[All in one](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/main.pdf)
+[Все вместе](https://taxus-d.github.io/astroconsp/LinearAlgebra2016/pdf/main.pdf)
 
 ### Отдельные главы
+|-|-|
+|(_не обновляется_) |[Линейные пространства](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Linspace/linspace.pdf)
+|(_не обновляется_) |[Матрицы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Matrices/matrices.pdf)
+|(_не обновляется_) |[Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf)
+|(_не написано_)    |Квадратичные формы и скалярные произведения
 
-* (_не обновляется_) [Линейные пространства](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Linspace/linspace.pdf) 
-* (_не обновляется_) [Матрицы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/Matrices/matrices.pdf) 
-* (_не обновляется_) [Линейные операторы](https://github.com/tis-p30/astroconsp/blob/master/LinearAlgebra2016/tex/LinOperators/linop.pdf) 
-* (_не написано_)    Квадратичные формы и скалярные произведения
+***
 
 ## Матстатистика (стили будут)
 
-[All in one](https://github.com/tis-p30/astroconsp/blob/master/MStatistics2016aut/main.pdf)
-
+#### Всё вместе, по стилям
+* [Для ридеров](https://taxus-d.github.io/astroconsp/MStatistics2016aut/pdf/main_ebook.pdf)
+* [Для печати](https://taxus-d.github.io/astroconsp/MStatistics2016aut/pdf/main_hardcopy.pdf)
+* [Для чтения с экрана компа](https://taxus-d.github.com/astroconsp/MStatistics2016aut/pdf/main_timbord.pdf)
