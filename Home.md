@@ -5,7 +5,7 @@ on Mathematics Faculty, [Astronomy Department](http://www.astro.spbu.ru/) (?) in
 
 They are in Russian, so some knowledge in this area is required :)
 
-##Currently available:
+## Currently available:
 
 1. [Сalculus](#Математический-анализ)
 2. [Linear algebra](#Линейная-алгебра)
