@@ -18,7 +18,7 @@ They are in Russian, so some knowledge in this area is required :)
 #### Всё вместе, по стилям
 * [Для ридеров](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_ebook.pdf)
 * [Для печати](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_hardcopy.pdf)
-* [Для чтения с экрана компа](https://taxus-d.github.com/astroconsp/Calculus2016aut/pdf/main_timbord.pdf)
+* [Для чтения с экрана компа](https://taxus-d.github.io/astroconsp/Calculus2016aut/pdf/main_timbord.pdf)
 
 #### Отдельные главы, в стиле `timbord`
 |  статус   |   глава |
@@ -33,7 +33,7 @@ They are in Russian, so some knowledge in this area is required :)
 #### Всё вместе, по стилям
 * [Для ридеров](https://taxus-d.github.io/astroconsp/Calculus2017spr/pdf/main_ebook.pdf)
 * [Для печати](https://taxus-d.github.io/astroconsp/Calculus2017spr/pdf/main_hardcopy.pdf)
-* [Для чтения с экрана компа](https://taxus-d.github.com/astroconsp/Calculus2017spr/pdf/main_timbord.pdf)
+* [Для чтения с экрана компа](https://taxus-d.github.io/astroconsp/Calculus2017spr/pdf/main_timbord.pdf)
 
 
 #### Отдельные главы, состояние
