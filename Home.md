@@ -61,7 +61,7 @@ They are in Russian, so some knowledge in this area is required :)
 
 ***
 
-## Матстатистика (стили будут)
+## Матстатистика
 
 #### Всё вместе, по стилям
 * [Для ридеров](https://taxus-d.github.io/astroconsp/MStatistics2016aut/pdf/main_ebook.pdf)
