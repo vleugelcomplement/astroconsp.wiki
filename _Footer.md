@@ -1,1 +1,1 @@
-`Powered by eternal alliance of weird particle and teletype ;\`
+<tt>Powered by eternal alliance of weird particle and teletype ;\</tt>
